@@ -1,14 +1,18 @@
 {
   "name": "malita--saracut--madalina-proiect",
+  "homepage": "https://malitamadalina.github.io/retete-react",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "typescript": "~7.0.2",
     "vite": "^8.3.6"
   },
